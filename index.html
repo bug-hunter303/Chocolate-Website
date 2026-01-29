@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velour Chocolatier | Crafted for Those Who Savor</title>
+    <meta name="description"
+        content="Velour Chocolatier - Luxury handcrafted chocolate, ethically sourced and small-batch produced for the ultimate indulgence.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Velour</a>
+            <ul class="nav-links">
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#features">Craft</a></li>
+                <li><a href="#shop">Collection</a></li>
+                <li><a href="#contact" class="btn-nav">Experience Velour</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="hero-bg-container">
+            <canvas id="hero-canvas"></canvas>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title fade-in-up">Crafted for Those Who Savor</h1>
+            <p class="hero-subtitle fade-in-up delay-200">The Ultimate Luxury in Every Bite</p>
+        </div>
+        <div class="scroll-indicator fade-in delay-600">
+            <span>Discover</span>
+            <div class="line"></div>
+        </div>
+    </header>
+
+    <!-- Brand Story Section -->
+    <section id="story" class="section story-section">
+        <div class="container story-container">
+            <div class="story-content reveal-on-scroll">
+                <span class="eyebrow">The Origin</span>
+                <h2 class="section-title">Heritage of Excellence</h2>
+                <div class="story-text">
+                    <p>Velour Chocolatier was born from a singular obsession: to create the world's most exquisite
+                        chocolate experience. Rooted in century-old European traditions yet reimagined for the modern
+                        palate, we bridge the gap between confectionery and art.</p>
+                    <p>We believe that true luxury lies in the details. From the misty plantations where our
+                        single-origin cacao is harvested to the temperate artisan studio where every bar is hand-poured,
+                        perfection is our only standard.</p>
+                </div>
+            </div>
+            <div class="story-image reveal-on-scroll delay-200">
+                <div class="image-wrapper">
+                    <img src="assets/images/story.png" alt="Artisan chocolatier crafting Valour chocolate">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features/Pillars Section -->
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card reveal-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <h3>Single-Origin Cacao</h3>
+                    <p>Ethically sourced from small, family-owned farms ensuring purity and sustainability in every
+                        bean.</p>
+                </div>
+                <div class="feature-card reveal-on-scroll delay-100">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-hands-holding-circle"></i>
+                    </div>
+                    <h3>Handcrafted Process</h3>
+                    <p>Produced in small batches by master chocolatiers who dedicate hours to refining texture and
+                        flavor.</p>
+                </div>
+                <div class="feature-card reveal-on-scroll delay-200">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3>Pure Indulgence</h3>
+                    <p>No artificial ingredients, preservatives, or compromises. Just pure, unadulterated pleasure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase Section -->
+    <section id="shop" class="section product-section">
+        <div class="container">
+            <header class="section-header center-text reveal-on-scroll">
+                <span class="eyebrow">The Collection</span>
+                <h2 class="section-title">Curated for Connoisseurs</h2>
+            </header>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <article class="product-card reveal-on-scroll">
+                    <div class="product-image">
+                        <img src="assets/images/product1.png" alt="Midnight Reserve Dark Chocolate Bar">
+                        <div class="overlay">
+                            <span class="view-btn">View Details</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Midnight Reserve</h3>
+                        <p class="price">$28.00</p>
+                    </div>
+                </article>
+                <!-- Product 2 -->
+                <article class="product-card reveal-on-scroll delay-100">
+                    <div class="product-image">
+                        <img src="assets/images/product2.png" alt="Golden Truffle Collection">
+                        <div class="overlay">
+                            <span class="view-btn">View Details</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Golden Truffle Collection</h3>
+                        <p class="price">$65.00</p>
+                    </div>
+                </article>
+                <!-- Product 3 -->
+                <article class="product-card reveal-on-scroll delay-200">
+                    <div class="product-image">
+                        <img src="assets/images/product3.png" alt="Cacao Noir Bonbons">
+                        <div class="overlay">
+                            <span class="view-btn">View Details</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cacao Noir</h3>
+                        <p class="price">$34.00</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonial-section">
+        <div class="container">
+            <header class="section-header center-text reveal-on-scroll">
+                <span class="eyebrow">Social Proof</span>
+                <h2 class="section-title">Voices of Delight</h2>
+            </header>
+            <div class="testimonial-grid">
+                <div class="testimonial-card reveal-on-scroll">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"Absolutely the most decadent chocolate I've ever tasted. The textures are divine."
+                    </p>
+                    <cite>- Eleanor R., Food Critic</cite>
+                </div>
+                <div class="testimonial-card reveal-on-scroll delay-100">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"A masterpiece in every bite. The unboxing experience alone is worth the price."
+                    </p>
+                    <cite>- James T., Sommelier</cite>
+                </div>
+                <div class="testimonial-card reveal-on-scroll delay-200">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"Velour completely redefined luxury for me. A perfect gift for special occasions."
+                    </p>
+                    <cite>- Sophia L., Verified Buyer</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="contact" class="section cta-section">
+        <div class="container">
+            <div class="cta-content reveal-on-scroll">
+                <h2>Experience Velour</h2>
+                <p>Join our exclusive list for early access to limited edition releases and private tastings.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" aria-label="Email Address" required>
+                    <button type="submit" class="btn-gold">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">Velour</a>
+                <p>© 2025 Velour Chocolatier. All rights reserved.</p>
+            </div>
+            <div class="footer-nav">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Shipping</a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
